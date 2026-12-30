@@ -1,7 +1,7 @@
 <img src="./assets/dusk.svg" width="100%" alt="暮色下的群山、湖水与一叶帆船" />
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=9071CF&center=true&vCenter=true&width=600&height=60&lines=Hi%2C+I'm+fxy;Welcome+to+my+GitHub;Keep+Learning%2C+Keep+Building." />
+<h2>Welcome to my GitHub</h2>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mojito03)
 [![Email](https://img.shields.io/badge/Email-524076?style=flat-square&logo=gmail&logoColor=white)](mailto:fxy3@qq.com)
@@ -19,18 +19,22 @@
 
 <h3 align="center">🧭 About Me</h3>
 
-喜欢写小工具，把重复的事交给程序。
+👋 我是 fxy，喜欢 Web 开发和开源。
 
-`Web 开发` · `自动化` · `开源`
+🛠️ 喜欢写小工具，把重复的事交给程序。
+
+🌱 正在学习开发 AI Agent。
 
 </td>
 <td width="350" valign="top" align="left">
 
-<h3 align="center">⚡ What I'm Doing</h3>
+<h3 align="center">🚀 Projects</h3>
 
-🌱 学习如何开发 AI Agent
+📝 [个人博客](https://fuxinyao.me) · 记录学习笔记和开发心得
 
-🛠️ 在个人项目中使用 AI 辅助编程
+🎨 [GitHub 主页](https://github.com/mojito03/mojito03) · 用 SVG 绘制暮色与夜景
+
+📂 [更多项目](https://github.com/mojito03?tab=repositories) · 浏览我的公开仓库
 
 </td>
 </tr>
