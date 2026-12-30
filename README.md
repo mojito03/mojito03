@@ -17,24 +17,24 @@
 <tr>
 <td width="350" valign="top" align="left">
 
-<h3 align="center">🧭 About Me</h3>
+<h3 align="center">🚀 核心开发项目</h3>
 
-👋 我是 fxy，喜欢 Web 开发和开源。
+⚙️ 后端开发项目
 
-🛠️ 喜欢写小工具，把重复的事交给程序。
+🤖 AI 应用项目
 
-🌱 正在学习开发 AI Agent。
+🔬 科研水印项目
 
 </td>
 <td width="350" valign="top" align="left">
 
-<h3 align="center">🚀 Projects</h3>
+<h3 align="center">✨ AI 协作作品</h3>
 
-📝 [ing](https://fuxinyao.me) · back项目
+📚 pocket-book · 口袋书
 
-🎨 [ing](https://github.com/mojito03/mojito03) · AI项目
+⚽ european-cup · 欧冠观赛助手
 
-📂 [ing](https://github.com/mojito03?tab=repositories) · ky项目
+🏯 henan-travel · 旅游指南针
 
 </td>
 </tr>
