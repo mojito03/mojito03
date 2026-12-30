@@ -1,14 +1,17 @@
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c4b5ed,50:ddd2f8,100:f2e8ff&height=120&section=header" width="100%" alt="" />
 
-<h2 align="center">Welcome to my GitHub</h2>
+<h2 align="center">Welcome to my GitHub ✨</h2>
 
 <p align="center">
-  <a href="https://github.com/mojito03"><strong>GitHub</strong></a>
-  &nbsp; · &nbsp;
+  <a href="https://fuxinyao.me/resume/"><strong>Resume</strong></a>
+  &nbsp;·&nbsp;
   <a href="mailto:fxy3@qq.com"><strong>Email</strong></a>
-  &nbsp; · &nbsp;
+  &nbsp;·&nbsp;
   <a href="https://fuxinyao.me"><strong>Blog</strong></a>
 </p>
+
+
 
 <table align="center">
   <thead>
