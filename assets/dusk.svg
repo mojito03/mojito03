@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 204" width="1200" height="204">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#292650"/><stop offset=".45" stop-color="#755998"/>
+      <stop offset=".8" stop-color="#dc8a9b"/><stop offset="1" stop-color="#ffc699"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffe5ad"/><stop offset=".45" stop-color="#ffad8a" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#f99996" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#efaca5"/><stop offset=".22" stop-color="#a278a6"/>
+      <stop offset="1" stop-color="#362e62"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="204" rx="15"/></clipPath>
+    <path id="pine" d="M0 0l-4 13 2-1-5 10 3-1-5 11h18L4 21l3 1-5-10 2 1Z"/>
+    <path id="spark" d="M0-5Q.6-.6 4 0Q.6.6 0 5Q-.6.6-4 0Q-.6-.6 0-5" fill="#fff2da"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1200v145H0z"/>
+    <ellipse fill="url(#glow)" cx="738" cy="131" rx="385" ry="125"/>
+    <g fill="#fff4e6">
+      <circle cx="738" cy="110" r="31" fill="#fff0c9"/>
+      <use href="#spark" x="202" y="37"/><use href="#spark" x="529" y="53"/>
+      <use href="#spark" x="997" y="26"/>
+      <path stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".75" d="M40 26h0m52 18h0m56-28h0m99 35h0m88-23h0m65 38h0m46-48h0m22 30h0m133-19h0m42 29h0m96-39h0m88 14h0m85 11h0m29-27h0m106 21h0m96-20h0"/>
+    </g>
+    <path fill="#ffe0c9" opacity=".36" d="M446 91l99-4 38 2 67 2zm323-8 88-3 79 4zm-171 22 54-2 82 2z"/>
+    <path fill="none" stroke="#453461" stroke-width="1.7" stroke-linecap="round" d="M568 75q7-1 10 5 2-6 9-8m-41 13q4 0 7 4 2-5 6-5m32-21q4 0 7 4 2-5 6-5"/>
+    <path fill="#af7596" d="M0 125L350 83l48 18 48-7 88 29 35-7 29 8 36-12 21 6 36 7 55 10 48-19 21 2 43-23 22 6 70-33 250 49v29H0Z"/>
+    <path fill="#795789" d="M0 90l110-34 52 22 61-17 80 39 41-3 83 24 38-2 108 16 41-5 72 13H0zm787 53 88-26 34 3 43-22 53-14 58-39 137 26v72Z"/>
+    <path fill="#4c3a70" d="M0 49l58 24 34-3 73 37 74-15 35 12 42-3 95 28 110 15H0zm851 95 77-17 41-4 104-33 46 3 81-40v91Z"/>
+    <path fill="url(#lake)" d="M0 143h1200v61H0z"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#ffdbaf" stroke-width="2.5" d="M702 145h73m-60 4h39m-45 4h54m-35 5h18m-23 5h34m-21 5h9m-22 7h20m-11 9h7"/>
+      <path stroke="#eed4df" opacity=".48" d="M387 148h178m22 3h39m-123 7h94m39 9h44m-199 4h75m273-23h130m-155 9h73m-43 12h129m-201 16h83m-268 2h69"/>
+    </g>
+    <g fill="#2a244b">
+      <path d="M628 159h35l-6 5h-23zm17-31v29h-15Z"/><path fill="#fff1d4" d="M647 136v21h12Z"/>
+      <path d="M632 166h26l-10 2h-11zm6 5h11l-4 2Z" opacity=".55"/>
+      <path d="M0 95q70 21 128 27l56 12 86-2 72 13 94 8-156 6H0zm1200-13-86 26-60 19-39 1-82 18 94 4h173Z"/>
+      <use href="#pine" transform="translate(68 67) scale(1.65)"/><use href="#pine" x="92" y="88"/>
+      <use href="#pine" x="120" y="99"/><use href="#pine" x="142" y="98"/>
+      <use href="#pine" x="189" y="110"/><use href="#pine" x="207" y="108"/>
+      <use href="#pine" x="1066" y="96"/><use href="#pine" x="1092" y="87"/>
+      <use href="#pine" transform="translate(1117 69) scale(1.4)"/>
+    </g>
+    <g fill="#191b36">
+      <path d="M0 126l104 17 57 20 122 7 44 13 74 6 67 15H0zm1200-5-103 26-61 17-77 7-48 19-98 14h387Z"/>
+      <use href="#pine" transform="translate(8 23) scale(4)"/><use href="#pine" transform="translate(46 63) scale(2.7)"/>
+      <use href="#pine" transform="translate(81 97) scale(1.9)"/><use href="#pine" transform="translate(105 83) scale(2.4)"/>
+      <use href="#pine" transform="translate(130 114) scale(1.6)"/><use href="#pine" x="166" y="135"/>
+      <use href="#pine" transform="translate(1187 22) scale(3.8)"/><use href="#pine" transform="translate(1159 61) scale(2.7)"/>
+      <use href="#pine" transform="translate(1132 94) scale(1.8)"/><use href="#pine" transform="translate(1086 112) scale(1.4)"/>
+    </g>
+  </g>
+</svg>
