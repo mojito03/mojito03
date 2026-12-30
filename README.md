@@ -49,4 +49,4 @@
 
 </div>
 
-<!-- <img src="./assets/night.svg" width="100%" alt="" /> -->
+<img src="./assets/night.svg" width="100%" alt="" />
