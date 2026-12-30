@@ -52,16 +52,6 @@
 
 ---
 
-### 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,vue,react,nodejs,mysql,redis,docker,linux,git,github,vscode&perline=8" />
-
-</div>
-
----
-
 ### 🔥 Featured Projects
 
 | Project | Description | Tech |
@@ -69,16 +59,6 @@
 | [🚀 Project A](https://github.com/YOUR_USERNAME/project-a) | AI 智能助手 | Python |
 | [⚡ Project B](https://github.com/YOUR_USERNAME/project-b) | 自动化工具 | Python |
 | [🌐 Project C](https://github.com/YOUR_USERNAME/project-c) | 个人博客 | Vue |
-
----
-
-<div align="center">
-
-### 📊 GitHub Stats
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=00000000&ring=9071cf&fire=ed906d&currStreakLabel=9071cf&sideLabels=8492a6&dates=8492a6&currStreakNum=9071cf&sideNums=9071cf" />
-
-</div>
 
 ---
 
