@@ -1,4 +1,4 @@
-<img src="./assets/dusk.svg" width="100%" alt="暮色下的群山、湖水与一叶帆船" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c4b5ed,50:ddd2f8,100:f2e8ff&height=120&section=header" width="100%" alt="" />
 
 <div align="center">
 <h2>Welcome to my GitHub</h2>
@@ -44,9 +44,7 @@
 
 ---
 
-<div align="center">
-<sub><em>Keep learning. Keep building. Keep growing.</em></sub>
+<h3 align="center">Focusing is about saying no.</h3>
+<p align="center">— Steve Jobs</p>
 
-</div>
-
-<img src="./assets/night.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c4b5ed,50:ddd2f8,100:f2e8ff&height=80&section=footer" width="100%" alt="" />
