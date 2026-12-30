@@ -30,11 +30,11 @@
 
 <h3 align="center">🚀 Projects</h3>
 
-📝 [个人博客](https://fuxinyao.me) · 记录学习笔记和开发心得
+📝 [ing](https://fuxinyao.me) · back项目
 
-🎨 [GitHub 主页](https://github.com/mojito03/mojito03) · 用 SVG 绘制暮色与夜景
+🎨 [ing](https://github.com/mojito03/mojito03) · AI项目
 
-📂 [更多项目](https://github.com/mojito03?tab=repositories) · 浏览我的公开仓库
+📂 [ing](https://github.com/mojito03?tab=repositories) · ky项目
 
 </td>
 </tr>
@@ -49,4 +49,4 @@
 
 </div>
 
-<img src="./assets/night.svg" width="100%" alt="" />
+<!-- <img src="./assets/night.svg" width="100%" alt="" /> -->
