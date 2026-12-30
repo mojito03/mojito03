@@ -1,7 +1,6 @@
 <img src="./assets/dusk.svg" width="100%" alt="暮色下的群山、湖水与一叶帆船" />
 
 <div align="center">
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=9071CF&center=true&vCenter=true&width=600&height=60&lines=Hi%2C+I'm+fxy;Welcome+to+my+GitHub;Keep+Learning%2C+Keep+Building." />
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mojito03)
@@ -31,7 +30,7 @@
 
 🌱 学习如何开发 AI Agent
 
-🛠️ 在个人项目中尝试 AI 辅助编程
+🛠️ 在个人项目中使用 AI 辅助编程
 
 </td>
 </tr>
@@ -42,11 +41,6 @@
 ---
 
 <div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=524076&style=flat-square&label=Profile+Views" />
-
-<br><br>
-
 <sub><em>Keep learning. Keep building. Keep growing.</em></sub>
 
 </div>
