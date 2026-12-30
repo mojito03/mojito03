@@ -20,45 +20,24 @@
 
 <h3 align="center">🧭 About Me</h3>
 
-热爱编程，喜欢探索新技术。
+喜欢写小工具，把重复的事交给程序。
 
-专注于人工智能、软件开发与自动化。
-
-**Interests**
-
-`Artificial Intelligence` · `Web Development`
-
-`Automation` · `Open Source`
+`Web 开发` · `自动化` · `开源`
 
 </td>
 <td width="350" valign="top" align="left">
 
 <h3 align="center">⚡ What I'm Doing</h3>
 
-- 🔭 正在开发有趣的个人项目
-- 🌱 正在学习 AI Agent
-- 🤖 探索人工智能与自动化
-- 💻 热爱开源与技术分享
-- 🚀 努力成为更好的开发者
-- ☕ Coffee & Coding
+🌱 学习如何开发 AI Agent
 
-> Stay hungry, stay foolish.
+🛠️ 在个人项目中尝试 AI 辅助编程
 
 </td>
 </tr>
 </table>
 
 </div>
-
----
-
-### 🔥 Featured Projects
-
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| [🚀 Project A](https://github.com/YOUR_USERNAME/project-a) | AI 智能助手 | Python |
-| [⚡ Project B](https://github.com/YOUR_USERNAME/project-b) | 自动化工具 | Python |
-| [🌐 Project C](https://github.com/YOUR_USERNAME/project-c) | 个人博客 | Vue |
 
 ---
 
